@@ -62,7 +62,8 @@ export default class StaticSiteGenerator {
 					<script>
 						document.querySelectorAll("h2, h3, h4, h5, h6").forEach(h => {
 							h.addEventListener("click", () => {
-								history.replaceState(null, "", "#" + h.textContent.toLowerCase().replaceAll(" ", "").replaceAll("-", ""))
+								const hash = "#" + h.textContent.toLowerCase().replace(/[^a-z]/g, "")
+								history.replaceState(null, "", hash)
 							})
 						})
 					</script>
