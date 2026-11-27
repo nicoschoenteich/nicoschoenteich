@@ -1,6 +1,6 @@
 ---
 topic: "wildcard"
-description: ""
+description: "In this blog post, I explore how AI agents are driving a co-evolution of the user interface. A separate chat window can't be the best way to work with agentic AI, can it?"
 ---
 
 # A few thoughts on AI agents, and how they change the user interface
