@@ -1,5 +1,5 @@
 ---
-topic: "star"
+topic: "wildcard"
 description: "A very personal blog post about feeling overwhelmed with the pace of change in the age of AI, and how we just have to keep learning."
 ---
 

@@ -1,5 +1,5 @@
 ---
-topic: "star"
+topic: "wildcard"
 description: "Building on top of the previous blog post, I will continue documenting my journey to a \"personal development environment\" using Neovim."
 ---
 

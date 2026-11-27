@@ -1,5 +1,5 @@
 ---
-topic: "star"
+topic: "wildcard"
 description: "Building on top of the previous two blog posts, this blog post will focus learning Vim keybindings, which is very central for using any Vim-based editor, let alone be productive with it."
 ---
 

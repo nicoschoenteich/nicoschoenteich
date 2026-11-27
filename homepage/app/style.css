@@ -98,6 +98,33 @@ article img {
 	max-width: 100%;
 }
 
+article h2, article h3, article h4, article h5, article h6 {
+	cursor: pointer;
+	position: relative;
+	width: fit-content;
+	padding-right: calc(0.5rem + 1.5rem + 0.5rem);
+}
+
+article h2::after, article h3::after, article h4::after, article h5::after, article h6::after {
+	content: "";
+	position: absolute;
+	right: 0.5rem;
+	top: -0.75rem;
+	height: 1.5em;
+	width: 1.5rem;
+	background-image: url("/public/img/wildcard-small.svg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	opacity: 0;
+	transition: opacity 0.15s ease;
+	z-index: -1;
+}
+
+article h2:hover::after, article h3:hover::after, article h4:hover::after, article h5:hover::after, article h6:hover::after {
+	opacity: 1;
+}
+
 pre {
 	background-color: white;
 	padding: 1rem;

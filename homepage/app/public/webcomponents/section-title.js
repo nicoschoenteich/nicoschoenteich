@@ -6,7 +6,7 @@ class NicoschoenteichSectionTitle extends HTMLElement {
 		this.innerHTML = `
       <div class="section-title">
         <h2 class="serif-italic">[${title}]</h2>
-        ${showStar ? `<img src="/public/img/star-small.svg" alt="" />` : ''}
+        ${showStar ? `<img src="/public/img/wildcard-small.svg" alt="" />` : ''}
       </div>
 
       <style>

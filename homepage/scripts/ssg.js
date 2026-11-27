@@ -59,6 +59,13 @@ export default class StaticSiteGenerator {
 						<img class="topic" src="/public/img/${metadata.topic}.svg" />
 					</div>
 					${postHtml}
+					<script>
+						document.querySelectorAll("h2, h3, h4, h5, h6").forEach(h => {
+							h.addEventListener("click", () => {
+								history.replaceState(null, "", "#" + h.textContent.toLowerCase().replaceAll(" ", "").replaceAll("-", ""))
+							})
+						})
+					</script>
 					<script src="https://utteranc.es/client.js"
 						repo="nicoschoenteich/nicoschoenteich"
 						issue-term="url"
